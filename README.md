@@ -2,6 +2,8 @@
 ## Deployment
 Install the dependencies listed in requirements.txt before deployment.
 
+Test du workflow CI sur une branche feature.
+
 ## Lab 2: Source code management with Git
 
 Steps completed in this repository:
