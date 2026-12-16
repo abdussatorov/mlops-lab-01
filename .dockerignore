@@ -4,3 +4,5 @@ venv_mlops
 .dvc
 __pycache__
 *.pyc
+*.tar
+k8s
